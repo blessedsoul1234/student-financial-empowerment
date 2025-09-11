@@ -520,34 +520,3 @@
       (+ (/ (* financial-need-score (get financial-need weights)) u100)
          (+ (/ (* extracurricular-score (get extracurricular weights)) u100)
             (/ (* essay-score (get essay weights)) u100)))))))
-
-
-;; title: scholarship-and-aid-optimization
-;; version:
-;; summary:
-;; description:
-
-;; traits
-;;
-
-;; token definitions
-;;
-
-;; constants
-;;
-
-;; data vars
-;;
-
-;; data maps
-;;
-
-;; public functions
-;;
-
-;; read only functions
-;;
-
-;; private functions
-;;
-
