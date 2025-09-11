@@ -410,33 +410,3 @@
     total-completions: (var-get total-completions)
   })
 
-
-;; title: financial-literacy-and-money-management-education
-;; version:
-;; summary:
-;; description:
-
-;; traits
-;;
-
-;; token definitions
-;;
-
-;; constants
-;;
-
-;; data vars
-;;
-
-;; data maps
-;;
-
-;; public functions
-;;
-
-;; read only functions
-;;
-
-;; private functions
-;;
-
